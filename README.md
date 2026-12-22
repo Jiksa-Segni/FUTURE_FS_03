@@ -9,7 +9,7 @@
 
 A professional, mobile-first website for J'DEN Fitness Center, a local gym near Summit Square in Addis Ababa, Ethiopia.
 
-**Live website:** [jiksa-segni.github.io/FUTURE_FS_03](https://jiksa-segni.github.io/FUTURE_FS_03/)  
+**Github Repository:** [jiksa-segni.github.io/FUTURE_FS_03](https://jiksa-segni.github.io/FUTURE_FS_03/)  
 **Project pitch:** [PITCH.md](PITCH.md)
 
 ---
