@@ -9,6 +9,7 @@
 | **Client** | J'DEN Fitness Center |
 | **Location** | Summit Square, Addis Ababa, Ethiopia |
 | **Services** | Weight Training, Cardio, and Yoga |
+| **Live demo** | [j-den.vercel.app](https://j-den.vercel.app/) |
 | **Github link(Repo)** | [Repository](https://jiksa-segni.github.io/FUTURE_FS_03/) |
 | **Developer** | Jiksa Segni |
 
